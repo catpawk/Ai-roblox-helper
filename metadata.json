@@ -1,0 +1,6 @@
+{
+  "name": "GemAI The Game AI",
+  "description": "Offline Game AI for Player 2 gameplay, game strategy Q&A, favorite topic learning, and simple tasks inside a 1-2 GB budget on 4 GB RAM phones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
